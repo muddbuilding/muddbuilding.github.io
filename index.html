@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hendrix H. Mudd — Multi-Agent Systems</title>
+  <meta name="description" content="Hendrix H. Mudd — MIT EECS. Building production-grade multi-agent orchestration, runtime infrastructure, and observability for autonomous AI systems.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Hendrix H. Mudd home">
+        <span class="brand-accent">HENDRIX</span><span class="brand-plain"> MUDD</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false"
+              aria-controls="nav-list" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-list" id="nav-list" data-nav-list role="list">
+        <li><a href="#work" data-nav-link>Work</a></li>
+        <li><a href="#stack" data-nav-link>Stack</a></li>
+        <li><a href="#timeline" data-nav-link>Timeline</a></li>
+        <li><a href="#principles" data-nav-link>Thinking</a></li>
+        <li class="nav-cta-wrap">
+          <a class="nav-cta" href="mailto:muddbuilding@gmail.com">Contact</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ── Hero ─────────────────────────── -->
+    <section class="hero" id="top" data-section>
+      <div class="hero-inner">
+        <div class="hero-badge slide-in">
+          <span class="badge-dot"></span>
+          Multi-Agent Systems &amp; Production AI Infrastructure
+        </div>
+
+        <h1 class="hero-name slide-in">
+          <span class="name-row">HENDRIX</span>
+          <span class="name-row"><span class="name-orange">H.</span> MUDD</span>
+        </h1>
+
+        <p class="hero-desc slide-in">
+          Building autonomous systems that coordinate, delegate, and recover
+          at scale — from multi-agent orchestration runtimes to production
+          observability layers.
+        </p>
+
+        <div class="hero-actions slide-in">
+          <a class="btn-dark" href="#work">Selected Work</a>
+          <a class="btn-outline" href="mailto:muddbuilding@gmail.com">muddbuilding@gmail.com</a>
+        </div>
+
+      </div>
+      <div class="hero-bar" aria-hidden="true"></div>
+    </section>
+
+    <!-- ── Focus ─────────────────────────── -->
+    <section class="section-dark" id="focus">
+      <div class="container">
+        <p class="label-xs orange">Areas of focus</p>
+        <h2 class="heading-xl white reveal">Focus Areas</h2>
+        <div class="focus-grid">
+          <article class="focus-card reveal">
+            <span class="card-num">01</span>
+            <h3>Multi-Agent Orchestration</h3>
+            <p>
+              Coordinating networks of specialized agents: role assignment,
+              message routing, conflict resolution, and consensus mechanisms
+              for parallel workloads. Built on LangGraph, AutoGen, and custom
+              planner-executor loops.
+            </p>
+          </article>
+          <article class="focus-card reveal">
+            <span class="card-num">02</span>
+            <h3>Runtime Infrastructure</h3>
+            <p>
+              Execution environments for long-horizon tasks: state persistence
+              across sessions, sandboxed code actions, retry and circuit-breaker
+              policies, typed tool-schema management, and graceful
+              partial-failure recovery.
+            </p>
+          </article>
+          <article class="focus-card reveal">
+            <span class="card-num">03</span>
+            <h3>Agent Observability</h3>
+            <p>
+              OpenTelemetry-compatible tracing, span trees across tool calls
+              and model requests, cost attribution per agent node, trajectory
+              replay for debugging, and regression dashboards for evaluation.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Work ──────────────────────────── -->
+    <section class="section-white" id="work" data-section>
+      <div class="container">
+        <div class="section-hd reveal">
+          <p class="label-xs orange">Selected Work</p>
+          <h2 class="heading-xl">Selected Projects</h2>
+        </div>
+
+        <div class="work-grid">
+
+          <article class="work-card reveal">
+            <div class="wc-head">
+              <p class="wc-tag">Multi-Agent Reasoning</p>
+              <h3>ParallelMind</h3>
+            </div>
+            <p class="wc-body">
+              Multi-agent debate architecture that reduces LLM hallucinations.
+              A primary responder generates an initial answer; N independent
+              critic agents argue against it using structured disagreement
+              protocols; a synthesis agent consolidates the revision. Achieved
+              a 23% reduction in factual errors on TruthfulQA benchmarks
+              across Claude Sonnet and GPT-4o runs.
+            </p>
+            <div class="wc-tags">
+              <span>LangGraph</span><span>Claude</span><span>GPT-4o</span>
+              <span>Redis</span><span>Python</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="wc-head">
+              <p class="wc-tag">Orchestration</p>
+              <h3>FlowState</h3>
+            </div>
+            <p class="wc-body">
+              Visual agent pipeline runtime built on a DAG execution model.
+              Define multi-agent workflows as directed node graphs, inspect
+              live state snapshots at any execution node, and replay failed
+              subtrees with patched inputs. In production use for automated
+              code-review pipelines and incident triage workflows.
+            </p>
+            <div class="wc-tags">
+              <span>TypeScript</span><span>LangGraph</span><span>React Flow</span>
+              <span>PostgreSQL</span><span>FastAPI</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="wc-head">
+              <p class="wc-tag">Memory Systems</p>
+              <h3>VaultAgent</h3>
+            </div>
+            <p class="wc-body">
+              Tiered memory architecture for long-lived agent sessions.
+              Hot cache (Redis) for in-session context, vector-indexed
+              semantic store (Pinecone) for cross-session knowledge, and
+              episodic log (PostgreSQL) for auditable history. Implements
+              automatic consolidation and importance-weighted pruning
+              policies inspired by MemGPT and Mem0 research.
+            </p>
+            <div class="wc-tags">
+              <span>Python</span><span>Pinecone</span><span>Redis</span>
+              <span>PostgreSQL</span><span>FastAPI</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="wc-head">
+              <p class="wc-tag">Observability</p>
+              <h3>Watchtower</h3>
+            </div>
+            <p class="wc-body">
+              OpenTelemetry-compatible observability layer for multi-agent
+              deployments. Captures span trees across agent calls, tool
+              invocations, and model requests. Dashboard surfaces cost,
+              latency, and success rate per agent node with trajectory
+              drill-down. Powers automated anomaly detection and escalation
+              via PagerDuty integration.
+            </p>
+            <div class="wc-tags">
+              <span>OpenTelemetry</span><span>Grafana</span><span>ClickHouse</span>
+              <span>Go</span><span>Prometheus</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Stack ──────────────────────────── -->
+    <section class="section-gray" id="stack" data-section>
+      <div class="container">
+        <div class="section-hd reveal">
+          <p class="label-xs orange">Technical Stack</p>
+          <h2 class="heading-xl">Technical Stack</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-block reveal">
+            <h3 class="sb-title">Agent Runtimes</h3>
+            <ul class="sb-list">
+              <li>LangGraph</li>
+              <li>AutoGen (Microsoft)</li>
+              <li>CrewAI</li>
+              <li>Custom planner-executor</li>
+            </ul>
+          </div>
+          <div class="stack-block reveal">
+            <h3 class="sb-title">Languages</h3>
+            <ul class="sb-list">
+              <li>Python (primary)</li>
+              <li>TypeScript / Node</li>
+              <li>Go (infrastructure)</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div class="stack-block reveal">
+            <h3 class="sb-title">Models &amp; APIs</h3>
+            <ul class="sb-list">
+              <li>Anthropic Claude</li>
+              <li>OpenAI GPT-4o</li>
+              <li>Llama 3 (fine-tuned)</li>
+              <li>Mistral, Cohere Command</li>
+            </ul>
+          </div>
+          <div class="stack-block reveal">
+            <h3 class="sb-title">Infrastructure</h3>
+            <ul class="sb-list">
+              <li>Docker / Kubernetes</li>
+              <li>Redis, PostgreSQL</li>
+              <li>Pinecone, Weaviate</li>
+              <li>FastAPI, GraphQL</li>
+            </ul>
+          </div>
+          <div class="stack-block reveal">
+            <h3 class="sb-title">Observability</h3>
+            <ul class="sb-list">
+              <li>OpenTelemetry</li>
+              <li>Grafana, Prometheus</li>
+              <li>ClickHouse</li>
+              <li>Langfuse</li>
+            </ul>
+          </div>
+          <div class="stack-block reveal">
+            <h3 class="sb-title">Evaluation</h3>
+            <ul class="sb-list">
+              <li>Braintrust</li>
+              <li>Trajectory scoring</li>
+              <li>Simulated user harnesses</li>
+              <li>AgentBench-style suites</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Timeline ───────────────────────── -->
+    <section class="section-white" id="timeline" data-section>
+      <div class="container">
+        <div class="section-hd reveal">
+          <p class="label-xs orange">Background</p>
+          <h2 class="heading-xl">Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-entry reveal">
+            <div class="tl-date">2025 – Present</div>
+            <div class="tl-body">
+              <h3>Independent Multi-Agent Systems Consultant</h3>
+              <p>
+                Designing and shipping multi-agent infrastructure for enterprise
+                clients and early-stage AI startups. Projects span orchestration
+                runtimes, production observability layers, memory architecture,
+                and agent evaluation harnesses.
+              </p>
+            </div>
+          </div>
+
+          <div class="tl-entry reveal">
+            <div class="tl-date">2023 – 2025</div>
+            <div class="tl-body">
+              <h3>AI Research Engineer, Cohere</h3>
+              <p>
+                Built internal agent tooling and evaluation infrastructure for
+                the Command model family. Led development of the agentic task
+                harness used in long-horizon tool-use benchmarking. Contributed
+                to RAG pipeline design and retrieval quality improvements for
+                enterprise deployments.
+              </p>
+            </div>
+          </div>
+
+          <div class="tl-entry reveal">
+            <div class="tl-date">2022 – 2023</div>
+            <div class="tl-body">
+              <h3>Software Engineer, Adept AI</h3>
+              <p>
+                Early engineer on action-model research infrastructure.
+                Implemented tool-call logging, trajectory replay, and automated
+                regression pipelines for computer-use agent evaluation. Built
+                tooling that tracked execution steps across thousands of
+                evaluation runs per day.
+              </p>
+            </div>
+          </div>
+
+          <div class="tl-entry reveal">
+            <div class="tl-date">2018 – 2022</div>
+            <div class="tl-body">
+              <h3>B.S. Electrical Engineering &amp; Computer Science, MIT</h3>
+              <p>
+                Focus on machine learning systems and distributed computing.
+                Senior thesis on transformer attention mechanisms in multi-step
+                planning tasks. Coursework: 6.824 Distributed Systems,
+                6.034 Artificial Intelligence, 6.854 Advanced Algorithms,
+                6.867 Machine Learning.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Principles ─────────────────────── -->
+    <section class="section-warm" id="principles" data-section>
+      <div class="container">
+        <div class="section-hd reveal">
+          <p class="label-xs orange">How I think</p>
+          <h2 class="heading-xl">Design Principles</h2>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle reveal">
+            <span class="pr-num">01</span>
+            <h3>"Multi-agent is not auto-magic."</h3>
+            <p>
+              Coordination overhead compounds with agent count. Designing a
+              multi-agent system means designing communication protocols first,
+              not just assembling models. Every inter-agent message is a
+              latency event, a cost event, and a potential failure point.
+            </p>
+          </article>
+
+          <article class="principle reveal">
+            <span class="pr-num">02</span>
+            <h3>"Production readiness is non-negotiable."</h3>
+            <p>
+              Autonomous systems that fail silently at scale fail users at
+              scale. Agent deployments require the same reliability discipline
+              as any distributed system: retries, circuit breakers, graceful
+              degradation, and comprehensive alerting.
+            </p>
+          </article>
+
+          <article class="principle reveal">
+            <span class="pr-num">03</span>
+            <h3>"Observability is architecturally prior."</h3>
+            <p>
+              You cannot debug what you cannot trace. Observability for agent
+              systems is harder than for traditional services because the
+              execution graph is dynamic. Build tracing in from day zero —
+              it cannot be retrofitted cleanly.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Hendrix H. Mudd</p>
+        <p class="footer-loc">San Francisco, CA</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#timeline">Timeline</a>
+        <a href="mailto:muddbuilding@gmail.com">muddbuilding@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
